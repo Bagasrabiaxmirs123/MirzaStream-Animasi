@@ -128,6 +128,28 @@
     "name": "Animasu"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anime-indo.lol&sz=%size%",
+    "fileHash": "sha256-895721489db7c7e148be474e0b8c074b4f1f6d021582a7e74f9b4de51c5738ff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 23108,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime",
+      "Movie"
+    ],
+    "version": 2,
+    "internalName": "AnimeIndo",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeIndo.cs3",
+    "name": "AnimeIndo"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeinProvider.cs3",
     "status": 1,
     "version": 7,
@@ -148,6 +170,29 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animein.net&size=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-f5af5f42b320023c66b56d52019a3362aef60a169d7f6cdc4c080822f770b420"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeInWeb.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AnimeInWeb",
+    "internalName": "AnimeInWeb",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime sub indo from AnimeInWeb with multiple qualities",
+    "fileSize": 65969,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "TvSeries"
+    ],
+    "iconUrl": "https://animeinweb.com/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-9004f282854506daf658a23ddd367707f05eaee1f3b67f529300778d8726a287"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeSail.cs3",
@@ -668,6 +713,50 @@
     "name": "Otakudesu"
   },
   {
+    "iconUrl": "https://animexin.dev/wp-content/uploads/2026/01/cropped-New-Logo-e1768365053967-192x192.png",
+    "fileHash": "sha256-7e80049cb75763d16575b8c2595924aa0051ddc3f190eee267377a39c585efee",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590543,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "TvSeries"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderAnimexin",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🎬 AnimexinDev - Streaming Anime Subtitle Indonesia dengan multi-server player!",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ProviderAnimexin.cs3",
+    "name": "ProviderAnimexin"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=donghive.vip&sz=128",
+    "fileHash": "sha256-a8cdc23a56f33fc48a01471bc1cf34f01cffac58f3bbf816fd12684ff020e2a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590544,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "TvSeries"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderDonghive",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🐝 Donghive - Platform streaming donghua China dengan subtitle Indonesia, dari jaringan Auratail!",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ProviderDonghive.cs3",
+    "name": "ProviderDonghive"
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
     "fileHash": "sha256-e19f895e12eb53f99a63855df4525241bc6fdc4e2089f01981a7bbb0d9972aad",
     "apiVersion": 1,
@@ -756,6 +845,29 @@
     "fileHash": "sha256-a5d569216e0644bf5e2909a37b437facbc124f7c16f1945a0565888c20ec20e3"
   },
   {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RareAnimesIndia.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "RareAnimesIndia",
+    "internalName": "RareAnimesIndia",
+    "authors": [
+      "raghav"
+    ],
+    "description": "hindi cartoon (unstable and many dead links)",
+    "fileSize": 158192,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "hi",
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://www.rareanimes.mov/wp-content/uploads/2023/11/cropped-Rare-Animes-India.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-595a496db17bd109fcfbc6690bde38abd02a7fc247fe8ba89da43c30bb87a2bc"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ReAnime.cs3",
     "status": 1,
     "version": 4,
@@ -841,6 +953,29 @@
     "iconUrl": "https://wallpapers.com/images/hd/anime-symbols-full-metal-alchemist-homunculi-black-and-red-59twpz44gslsiv1o.jpg",
     "apiVersion": 1,
     "fileHash": "sha256-85c3f1bca63d6e6c892417439a7a525cc266897263adeac55ec2ebbf4a5836c2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/WinbuProvider.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "WinbuProvider",
+    "internalName": "WinbuProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Winbu — Streaming Anime & Series with Indonesian Subtitles",
+    "fileSize": 53132,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "TvSeries"
+    ],
+    "iconUrl": "https://winbu.org/wp-content/uploads/2025/04/file-0000000068a051f6aed60f781c75581b-conversation-id-67ef899f-e0f8-8011-8643-02848517c045-message-i-1-e1744432620825.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a732328a039b25d64f07e0bddbfc49206e92688e2f7fae91afd601bba9d2de3c"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Xanime.cs3",
