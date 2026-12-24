@@ -1,25 +1,25 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AlqanimeProvider.cs3",
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "fileHash": "sha256-975bf282741e41340d748e0f58315a122080d8c9fb4300eea89e7d80f6b554a8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 29299,
     "status": 1,
-    "version": 6,
-    "name": "AlqanimeProvider",
-    "internalName": "AlqanimeProvider",
-    "authors": [
-      "Miku"
-    ],
-    "description": "Alqanime — Streaming Anime, Donghua Subtitle Indonesia",
-    "fileSize": 92656,
-    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
     "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
     "tvTypes": [
       "AnimeMovie",
       "OVA",
       "Anime"
     ],
-    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-80cb741d9bfbba8b1e08078eb16d6a1a3292a7296acc2672f62aae8741bbd13d"
+    "version": 7,
+    "internalName": "Alqanime",
+    "description": "Nonton & Download Anime Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Alqanime.cs3",
+    "name": "Alqanime"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniChan.cs3",
@@ -868,27 +868,26 @@
     "fileHash": "sha256-85c3f1bca63d6e6c892417439a7a525cc266897263adeac55ec2ebbf4a5836c2"
   },
   {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/WinbuProvider.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "WinbuProvider",
-    "internalName": "WinbuProvider",
-    "authors": [
-      "Miku"
-    ],
-    "description": "Winbu — Streaming Anime & Series with Indonesian Subtitles",
-    "fileSize": 53132,
-    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
-    "language": "id",
-    "tvTypes": [
-      "AnimeMovie",
-      "Anime",
-      "OVA",
-      "TvSeries"
-    ],
-    "iconUrl": "https://winbu.org/wp-content/uploads/2025/04/file-0000000068a051f6aed60f781c75581b-conversation-id-67ef899f-e0f8-8011-8643-02848517c045-message-i-1-e1744432620825.png",
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/winbu.png",
+    "fileHash": "sha256-1215d053ab1d593d1dc9a19b9f418b527e4effa2404172d8394492f450adccc1",
     "apiVersion": 1,
-    "fileHash": "sha256-a732328a039b25d64f07e0bddbfc49206e92688e2f7fae91afd601bba9d2de3c"
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 23073,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 11,
+    "internalName": "Winbu",
+    "description": "Nonton Anime, Donghua, Film, dan TV Show Subtitle Indonesia",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Winbu.cs3",
+    "name": "Winbu"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Xanime.cs3",
