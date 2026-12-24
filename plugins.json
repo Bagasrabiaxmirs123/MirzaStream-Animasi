@@ -606,27 +606,6 @@
     "fileHash": "sha256-922a8c2d07bbe77d2a171ab8bbb676e8a9aa6baa4682bde83a3e0eedf25ee2cc"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://nimegami.id&sz=%size%",
-    "fileHash": "sha256-26ab8c5cb5ed97d8565ff504d5244a163294891284d9d4f2f444f4e1b99a2d04",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "fileSize": 23306,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "ExtremeBoy"
-    ],
-    "tvTypes": [
-      "AnimeMovie",
-      "OVA",
-      "Anime"
-    ],
-    "version": 2,
-    "internalName": "Nimegami",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Nimegami.cs3",
-    "name": "Nimegami"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/NineAnime.cs3",
     "status": 1,
     "version": 6,
@@ -801,50 +780,6 @@
     "name": "ProviderSamehadaku"
   },
   {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RaghavAnime.cs3",
-    "status": 1,
-    "version": 76,
-    "name": "RaghavAnime",
-    "internalName": "RaghavAnime",
-    "authors": [
-      "raghav"
-    ],
-    "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB) - Raghav Aggregated Anime Pluginn )",
-    "fileSize": 636982,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-cddeb204b48a044abb4acd269e9abd6036912c7a26703218add5d1fa3f42aff5"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RaghavAnimeKitsu.cs3",
-    "status": 1,
-    "version": 28,
-    "name": "RaghavAnimeKitsu",
-    "internalName": "RaghavAnimeKitsu",
-    "authors": [
-      "raghav"
-    ],
-    "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB) - Kitsu Catalog",
-    "fileSize": 647125,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a5d569216e0644bf5e2909a37b437facbc124f7c16f1945a0565888c20ec20e3"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RareAnimesIndia.cs3",
     "status": 1,
     "version": 3,
@@ -888,28 +823,6 @@
     "iconUrl": "https://reanime.to/favicon-32x32.png",
     "apiVersion": 1,
     "fileHash": "sha256-c1c59e7ca641568725017be10d591d37fb1f48484d89cf27074bd256f1fbcab3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Senshi.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "Senshi",
-    "internalName": "Senshi",
-    "authors": [
-      "raghav"
-    ],
-    "description": "Anime with sub & dub, multi-language subtitles",
-    "fileSize": 108271,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://senshi.to/assets/Senshi_Logo-D4bDbCzd.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-39edb5db69e4e0f28c786f6d5da703aedb25a1cb6ddc770e6d9ffc8780596652"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://x6.sokuja.uk&sz=%size%",
