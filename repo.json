@@ -1,0 +1,8 @@
+{
+  "name": "MirzaStream-Animasi",
+  "description": "Ekstensi CloudStream MirzaStream-Animasi",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/plugins.json"
+  ]
+}

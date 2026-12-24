@@ -1,0 +1,887 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AlqanimeProvider.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AlqanimeProvider",
+    "internalName": "AlqanimeProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Alqanime — Streaming Anime, Donghua Subtitle Indonesia",
+    "fileSize": 92656,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-80cb741d9bfbba8b1e08078eb16d6a1a3292a7296acc2672f62aae8741bbd13d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniChan.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "AniChan",
+    "internalName": "AniChan",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Watch Anime in HD with Sub, Dub and Hardsub",
+    "fileSize": 76097,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anichan.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-35b2164269b1f2b2afaa0437bdca2167c40ba9f7b671e1dab933a77055080b43"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=%size%",
+    "fileHash": "sha256-5294fb1ba12137befa5957edbc22e7b28f81382dd2cd5232896632ab1cfe5498",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 39884,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 3,
+    "internalName": "Anichin",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Anichin.cs3",
+    "name": "Anichin"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Anidap.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "Anidap",
+    "internalName": "Anidap",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime with Sub, Dub & Hardsub from Anidap",
+    "fileSize": 79693,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anikuro.ru/static/favicon/favicon-96x96.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9efaa55e071e66bcafda161d52e85aafe8139ab383c3b739c676b79fbeec1e25"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniKotoAnime.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "AniKotoAnime",
+    "internalName": "AniKotoAnime",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "AniKoto Anime - Watch Anime Sub & Dub in HD",
+    "fileSize": 57631,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-6a5d5bf3eb490a27e1c65737389f3e3a2542abbea1f2f65877e3630ddf67521d"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://animasuid.com&sz=%size%",
+    "fileHash": "sha256-cd47b5816459655678b38690db8a463f29a3f4086415faad200817d610aba9a1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 14754,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Animasu",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Animasu.cs3",
+    "name": "Animasu"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeinProvider.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "AnimeinProvider",
+    "internalName": "AnimeinProvider",
+    "authors": [
+      "Miku"
+    ],
+    "description": "Animein — Streaming Anime Subtitle Indonesia (API)",
+    "fileSize": 49261,
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animein.net&size=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-f5af5f42b320023c66b56d52019a3362aef60a169d7f6cdc4c080822f770b420"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeSail.cs3",
+    "status": 1,
+    "version": 21,
+    "name": "AnimeSail",
+    "internalName": "AnimeSail",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dari AnimeSail.",
+    "fileSize": 28861,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anisail.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-69df3073a02c8a1119a50c5ae3b46b628f4af81109184fdca6daeee8f41ed7bc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AnimeWorldIndia.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "AnimeWorldIndia",
+    "internalName": "AnimeWorldIndia",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime World India - Hindi, Tamil, Telugu Anime & Cartoons with multi-audio",
+    "fileSize": 61765,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "hi",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "iconUrl": "https://watchanimeworld.top/wp-content/uploads/AW_Smiley.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-83adbc15684ee6bc3225585b8c9cf0772b813bf8d4cfce648d86603636b17507"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Animo.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Animo",
+    "internalName": "Animo",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime(sub,dub)",
+    "fileSize": 51023,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://4animo.xyz/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-7ab91b533fdcb50761f1bd8bd31a315965eba00da830d51d2ffec94775f915a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniPM.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AniPM",
+    "internalName": "AniPM",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime with Sub & Dub from ani.pm",
+    "fileSize": 77495,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ani.pm&sz=64",
+    "apiVersion": 1,
+    "fileHash": "sha256-086584257908d19c49c212cad427c51a06a5c901b9255787ad278873030e46aa"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniStream.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AniStream",
+    "internalName": "AniStream",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "Watch anime in HD with English Sub and Dub from AniStream",
+    "fileSize": 30420,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://anistream.one/og.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-22bf1e1c6ac3e027569a731201d06846affae653324e4893e9a504125f2d4595"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniSuge.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AniSuge",
+    "internalName": "AniSuge",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime from AniSuge with Sub and Dub support",
+    "fileSize": 71543,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anisuge.tv/assets/images/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-53b5f96901ab08afefb3340f3278bbfad0989ecc4162b054ea7b449fbdff7df4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/AniWaves.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "AniWaves",
+    "internalName": "AniWaves",
+    "authors": [
+      "raghav"
+    ],
+    "description": "720p sub and dub anime",
+    "fileSize": 64493,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://aniwaves.ru/assets/images/aniwave.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3915561a3afb9a0cecc600d440bb23fa2b190acac954c23c2de9dfde77a13d68"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Anoboy.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Anoboy",
+    "internalName": "Anoboy",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate dari Anoboy.",
+    "fileSize": 33402,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.lat&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-a7f5ff6f23ab868ee68d634f74c31db591e5935aee929d698685cf1d62f60d36"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://ca3d.site&sz=%size%",
+    "fileHash": "sha256-314e7628a7efec6e0c323b225c3009e27b971631a140b619085e6765b4580b89",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 29969,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "CA3D",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/CA3D.cs3",
+    "name": "CA3D"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://donghive.vip&sz=%size%",
+    "fileHash": "sha256-836fa09519a8ac309688481b7baac6e539038393b29b2edb8268a52b002d9f3a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 25108,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 4,
+    "internalName": "Donghub",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Donghub.cs3",
+    "name": "Donghub"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Dubbindo.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Dubbindo",
+    "internalName": "Dubbindo",
+    "authors": [
+      "kingpoky"
+    ],
+    "description": "Dubbindo — video self-hosted (video source[src] langsung, bukan iframe embed).",
+    "fileSize": 11384,
+    "repositoryUrl": "https://github.com/kingpoky/cloudstream-repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "iconUrl": "https://www.dubbindo.site/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-c00953d40895f4219b64f9f73eabb960aaa8d44c9c3f668973125a10ec15fc53"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Enxapi.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Enxapi",
+    "internalName": "Enxapi",
+    "authors": [
+      "kingpoky"
+    ],
+    "description": "Enxapi — katalog donghua sub Indo lewat JSON API /api/v1 (bukan scraping HTML).",
+    "fileSize": 39433,
+    "repositoryUrl": "https://github.com/kingpoky/cloudstream-repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://enxapi.id/favicon-32.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-ceda0b32aae510a98157f7af4b2410662d542871433bbecb04f35ff0006d3aaa"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Gomunime.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "Gomunime",
+    "internalName": "Gomunime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dari Gomunime.",
+    "fileSize": 25542,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=gomunime.top&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-bbbd86dd8e85fe62902c773ad182695da9836b935f4ba850d15f93cbf9596da4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/GoTaku.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "GoTaku",
+    "internalName": "GoTaku",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Hardsub and dub from Gotaku",
+    "fileSize": 64360,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://gotaku.to/images/icons/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e9ca8cc26c114d0bf827e212c722d564e24d8b34fe0bb764b27b51296a4a6dcb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Kazefuri.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "Kazefuri",
+    "internalName": "Kazefuri",
+    "authors": [
+      "kingpoky"
+    ],
+    "description": "Kazefuri + 2 turunan family (Nekokun, AuraTail) — WP-anime-theme (mobius/mirror).",
+    "fileSize": 19458,
+    "repositoryUrl": "https://github.com/kingpoky/cloudstream-repo",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://kazefuri.space/wp-content/uploads/2023/08/cropped-favicon-32x32.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-89f48ef79d6dea7d599524acccb47d97e706b4218238038c3ed323ce51bcc387"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kuramanime.ink&sz=%size%",
+    "fileHash": "sha256-a2269ce649a81352bae8f08ed7ac0b341eecc3b4962b7330d852560c254c4805",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 27918,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 6,
+    "internalName": "Kuramanime",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Kuramanime.cs3",
+    "name": "Kuramanime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kuronime.sbs&sz=%size%",
+    "fileHash": "sha256-cdd7dd4a41ef1bedd2c431388a29ea41fa5cbd628a08f6664e8da4d920e2909e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 29530,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "Kuronime",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Kuronime.cs3",
+    "name": "Kuronime"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Layaranime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Layaranime",
+    "internalName": "Layaranime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime terlengkap dan terupdate dari Layaranime.",
+    "fileSize": 19105,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=layaranime.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-e6d3f952b3ff72cf6423883ea1f2e88f1abd3e9ee9edbbbc6f3bf73d90ee1228"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Miruro.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "Miruro",
+    "internalName": "Miruro",
+    "authors": [
+      "raghav"
+    ],
+    "description": "ANIME(SUB,DUB)-MULTI SOURCE",
+    "fileSize": 92237,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://repository-images.githubusercontent.com/567000493/281ea6b4-7159-4ac7-b5f1-34abf335c033",
+    "apiVersion": 1,
+    "fileHash": "sha256-922a8c2d07bbe77d2a171ab8bbb676e8a9aa6baa4682bde83a3e0eedf25ee2cc"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://nimegami.id&sz=%size%",
+    "fileHash": "sha256-26ab8c5cb5ed97d8565ff504d5244a163294891284d9d4f2f444f4e1b99a2d04",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 23306,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Nimegami",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Nimegami.cs3",
+    "name": "Nimegami"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/NineAnime.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "NineAnime",
+    "internalName": "NineAnime",
+    "authors": [
+      "raghav"
+    ],
+    "description": "anime from 9anime clone with sub and dub",
+    "fileSize": 49894,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly9pLmF1ZGlvbWFjay5jb20vOWFuaW1lcy8zODE4MDE3MGZmLndlYnA%2FbWluPXRydWUmaGVpZ2h0PTE0MDAmd2lkdGg9MTQwMA%3D%3D/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D",
+    "apiVersion": 1,
+    "fileHash": "sha256-f212bf1befe906c655648c2a0feabedef6dd44e0a917fa49a75c30d216004a59"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/NontonAnimeID.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "NontonAnimeID",
+    "internalName": "NontonAnimeID",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate gratis dari NontonAnimeID.",
+    "fileSize": 39564,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nontonanime.id&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-753776fde360120d832e77a100b3090a5fdb1df41ae04ac0af7facbde20e0e7c"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://oploverz.ch&sz=%size%",
+    "fileHash": "sha256-f9fa99cfa801e46b4e47d5b562e6016313e6eacdff902c93cb5a9d30781d29d4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 33972,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 3,
+    "internalName": "Oploverz",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Oploverz.cs3",
+    "name": "Oploverz"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://otakudesu.blog&sz=%size%",
+    "fileHash": "sha256-b50a1ca6eaa8bbbac64addea05a57bb0581977a5569143bc0c0d270693177958",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 39471,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Otakudesu",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Otakudesu.cs3",
+    "name": "Otakudesu"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+    "fileHash": "sha256-e19f895e12eb53f99a63855df4525241bc6fdc4e2089f01981a7bbb0d9972aad",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590613,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderDonghuastream",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] 🐉 Donghuastream - Platform streaming anime Donghua China dengan subtitle Indonesia terlengkap!",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ProviderDonghuastream.cs3",
+    "name": "ProviderDonghuastream"
+  },
+  {
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://v1.samehadaku.how&size=%size%",
+    "fileHash": "sha256-d271eedae3fabcf81141c2cbad19c444a9f4c59c179b9e031cc22e33dd10710a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/byimam2nd/oce",
+    "fileSize": 590577,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "Duro92",
+      "CodeSanzz",
+      "Imam2nd"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 30001036,
+    "internalName": "ProviderSamehadaku",
+    "description": "[v5.1.0 #1036 | 2026-11-27 13:02 WIB] ⛩️ Samehadaku - Streaming Anime Subtitle Indonesia dengan kualitas tinggi dan update tercepat!",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ProviderSamehadaku.cs3",
+    "name": "ProviderSamehadaku"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RaghavAnime.cs3",
+    "status": 1,
+    "version": 76,
+    "name": "RaghavAnime",
+    "internalName": "RaghavAnime",
+    "authors": [
+      "raghav"
+    ],
+    "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB) - Raghav Aggregated Anime Pluginn )",
+    "fileSize": 636982,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-cddeb204b48a044abb4acd269e9abd6036912c7a26703218add5d1fa3f42aff5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/RaghavAnimeKitsu.cs3",
+    "status": 1,
+    "version": 28,
+    "name": "RaghavAnimeKitsu",
+    "internalName": "RaghavAnimeKitsu",
+    "authors": [
+      "raghav"
+    ],
+    "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB) - Kitsu Catalog",
+    "fileSize": 647125,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a5d569216e0644bf5e2909a37b437facbc124f7c16f1945a0565888c20ec20e3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/ReAnime.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "ReAnime",
+    "internalName": "ReAnime",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Re:ANIME - Anime with Sub & Dub",
+    "fileSize": 81265,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://reanime.to/favicon-32x32.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c1c59e7ca641568725017be10d591d37fb1f48484d89cf27074bd256f1fbcab3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Senshi.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "Senshi",
+    "internalName": "Senshi",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime with sub & dub, multi-language subtitles",
+    "fileSize": 108271,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://senshi.to/assets/Senshi_Logo-D4bDbCzd.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-39edb5db69e4e0f28c786f6d5da703aedb25a1cb6ddc770e6d9ffc8780596652"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://x6.sokuja.uk&sz=%size%",
+    "fileHash": "sha256-61b025aed7446405d8dd06edfbc88a3b949f93f095735f2b7b4c03df878af813",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 25242,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "version": 4,
+    "internalName": "Sokuja",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Sokuja.cs3",
+    "name": "Sokuja"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/TwoDHive.cs3",
+    "status": 1,
+    "version": 17,
+    "name": "TwoDHive",
+    "internalName": "TwoDHive",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Anime and movies from 2Dhive with Sub and Dub support",
+    "fileSize": 54581,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://wallpapers.com/images/hd/anime-symbols-full-metal-alchemist-homunculi-black-and-red-59twpz44gslsiv1o.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-85c3f1bca63d6e6c892417439a7a525cc266897263adeac55ec2ebbf4a5836c2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/Xanime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Xanime",
+    "internalName": "Xanime",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "anime with sub and dub",
+    "fileSize": 51339,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=xanime.me&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6e59602e2707e14d8b756d1a31fd5fe29e73a3ce9ab5a789bc48da4e82887f33"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://yunshanid.site&sz=%size%",
+    "fileHash": "sha256-82acc0b59b04c215600933c74111f7adc3d8950834794aa88aa0c142befeb07a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "fileSize": 26770,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "YunshanID",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Animasi/main/YunshanID.cs3",
+    "name": "YunshanID"
+  }
+]
